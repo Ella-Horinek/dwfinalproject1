@@ -1,0 +1,53 @@
+@charset "UTF-8";
+ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    overflow: hidden;
+    background-color: #CCA7A2;
+}
+li {
+    float: left;
+}
+li a {
+    display: block;
+    color: white;
+    padding: 14px;
+    text-align: center;
+    text-decoration: none;
+}
+li a:hover:not(.active) {
+    background-color: #D6C9C9;
+}
+.active {
+    background-color: #B7999C;
+}
+body div {
+    margin-left: 15%;
+    width: 70%;
+    background-color: #D9BBF9;
+}
+body {
+    background-color: #7871AA;
+}
+.BANNERPIC {
+}
+.BANNERPIC img {
+    width: 100%;
+    height: auto;
+}
+.floatpicright {
+}
+.floatpicright p img {
+    width: 33%;
+    float: right;
+    height: auto;
+}
+.floatpicleft {
+}
+article {
+    clear: both;
+}
+.floatcenter {
+    text-align-last: center;
+}
